@@ -1,0 +1,112 @@
+{
+  "k": -0.2967024588628053,
+  "b": 360.094665593511,
+  "max_distance_px": 566.1028616779817,
+  "r_squared": 0.802809954642149,
+  "samples": [
+    {
+      "press_ms": 50,
+      "start_pos": [
+        397,
+        613
+      ],
+      "end_pos": [
+        397,
+        613
+      ],
+      "distance_px": 0.0,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 100,
+      "start_pos": [
+        397,
+        613
+      ],
+      "end_pos": [
+        397,
+        613
+      ],
+      "distance_px": 0.0,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 180,
+      "start_pos": [
+        33,
+        320
+      ],
+      "end_pos": [
+        662,
+        318
+      ],
+      "distance_px": 629.0031796422018,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 280,
+      "start_pos": [
+        661,
+        315
+      ],
+      "end_pos": [
+        571,
+        346
+      ],
+      "distance_px": 95.1892851112981,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 400,
+      "start_pos": [
+        321,
+        494
+      ],
+      "end_pos": [
+        318,
+        512
+      ],
+      "distance_px": 18.24828759089466,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 530,
+      "start_pos": [
+        318,
+        512
+      ],
+      "end_pos": [
+        318,
+        512
+      ],
+      "distance_px": 0.0,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 670,
+      "start_pos": [
+        397,
+        613
+      ],
+      "end_pos": [
+        397,
+        613
+      ],
+      "distance_px": 0.0,
+      "landed_on_tile": true
+    },
+    {
+      "press_ms": 800,
+      "start_pos": [
+        397,
+        613
+      ],
+      "end_pos": [
+        397,
+        613
+      ],
+      "distance_px": 0.0,
+      "landed_on_tile": true
+    }
+  ]
+}

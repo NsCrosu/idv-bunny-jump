@@ -1,0 +1,15 @@
+# ---- 确定依赖（核心 I/O + 视觉基础）----
+numpy>=1.24
+opencv-python>=4.8
+mss>=9.0            # 高速屏幕区域捕获
+pywin32>=306       # 窗口定位 / 前台置顶 / SendInput 兜底
+PyYAML>=6.0        # 读取 config.yaml
+
+# ---- OCR（识别“织梦兔出现啦 / 步数剩余：X”），二选一 ----
+# 方案A（推荐，中文准确率高，但体积大、首次下载模型）：
+#   pip install paddlepaddle paddleocr
+# 方案B（轻量，需自备中文训练数据，准确率一般）：
+#   先安装 Tesseract 程序：https://github.com/UB-Mannheim/tesseract/wiki
+#   再： pip install pytesseract
+#
+# 代码通过 src/ocr.py 的 OCRBackend 接口适配，先装哪个都行。

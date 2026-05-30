@@ -1,0 +1,68 @@
+window:
+  title_keyword: 第五人格
+  bring_to_front: false
+  client_margin:
+    left: 0
+    top: 0
+    right: 0
+    bottom: 0
+capture_backend: printwindow
+input:
+  backend: window_pos
+  tap_point_norm:
+    x: 0.65
+    y: 0.8
+phase_a:
+  interval_s: 0.5
+  jump_count: 10
+  press_down_ms: 1
+phase_b:
+  text_roi_norm:
+    x: 0.25
+    y: 0.04
+    w: 0.5
+    h: 0.12
+  appear_keyword: 织梦兔出现
+  steps_keyword: 步数剩余
+  poll_interval_s: 0.1
+  appear_timeout_s: 30.0
+calibration:
+  k: 1.895848
+  b: 0.0
+  max_distance_px: null
+vision:
+  player_hsv_lower:
+  - 95
+  - 40
+  - 50
+  player_hsv_upper:
+  - 130
+  - 255
+  - 255
+  bunny_hsv_lower: null
+  bunny_hsv_upper: null
+  tile_detect:
+    min_tile_area: 5000
+    max_tile_area: 80000
+    ui_top_ratio: 0.2
+    ui_left_w_ratio: 0.22
+    ui_left_h_ratio: 0.4
+    grass_h_lower: 30
+    grass_h_upper: 65
+    grass_s_lower: 30
+    grass_s_upper: 180
+    grass_v_lower: 80
+    grass_v_upper: 255
+    bright_v_threshold: 230
+    bright_s_threshold: 30
+    dark_v_threshold: 50
+    morph_open_k: 7
+    morph_close_k: 9
+    aspect_lo: 0.4
+    aspect_hi: 2.5
+    top_height_ratio: 0.55
+    top_min_area: 1000
+runtime:
+  fps_assumption: 60
+  dry_run: false
+  log_level: INFO

@@ -1,0 +1,45 @@
+{
+  "restart_x": 0.63,
+  "restart_y": 0.8,
+  "calib_samples": [
+    [
+      460.0,
+      820.0
+    ],
+    [
+      430.0,
+      850.0
+    ],
+    [
+      480.0,
+      920.0
+    ],
+    [
+      470.0,
+      910.0
+    ]
+  ],
+  "calib_k": 1.9013918376975703,
+  "calib_b": 0.0,
+  "auto_restart": true,
+  "vision_ui_top_ratio": 0.2,
+  "vision_ui_left_w_ratio": 0.22,
+  "vision_ui_left_h_ratio": 0.4,
+  "vision_grass_h_lower": 30,
+  "vision_grass_h_upper": 65,
+  "vision_grass_s_lower": 30,
+  "vision_grass_s_upper": 180,
+  "vision_grass_v_lower": 80,
+  "vision_grass_v_upper": 255,
+  "vision_bright_v_threshold": 230,
+  "vision_bright_s_threshold": 30,
+  "vision_dark_v_threshold": 50,
+  "vision_morph_open_k": 7,
+  "vision_morph_close_k": 9,
+  "vision_min_tile_area": 5000,
+  "vision_max_tile_area": 80000,
+  "vision_aspect_lo": 0.4,
+  "vision_aspect_hi": 2.5,
+  "vision_top_height_ratio": 0.55,
+  "vision_top_min_area": 1000
+}
