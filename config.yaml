@@ -27,7 +27,7 @@ phase_b:
   poll_interval_s: 0.1
   appear_timeout_s: 30.0
 calibration:
-  k: 1.895848
+  k: 1.955203
   b: 0.0
   max_distance_px: null
 vision:
